@@ -146,10 +146,10 @@ GitHub Actions — see <a href="https://github.com/ztxtech/ztxtech/tree/main/.gi
 (metrics · aion commits · snake · daily quote).*</sub>
 
 <!-- QUOTE-OF-THE-DAY -->
-<!-- quote-of-the-day:2026-12-11 -->
-> 💬 _Drift is the model's autobiography._
+<!-- quote-of-the-day:2026-12-12 -->
+> 💬 _Belief is what you carry between two pieces of evidence._
 
-_Last refreshed: 2026-12-11 (Asia/Shanghai)_
+_Last refreshed: 2026-12-12 (Asia/Shanghai)_
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=7C3AED,06B6D4,10B981,F59E0B,EF4444&height=120&section=footer"/>
 
