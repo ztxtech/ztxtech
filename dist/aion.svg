@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="214" viewBox="0 0 900 214">
+<style>text {font: 16px monospace; fill: #24292f}
+@media (prefers-color-scheme: dark) {text {fill: #e6edf3}}</style>
+<text x="12" y="25">2026-12-19  8904efa  Add Emerging in Awesome AI Agents badge (#5)</text><text x="12" y="50">2026-12-16  0dbbc4e  docs: add structured discussion forms (#4)</text><text x="12" y="75">2026-12-16  bd06f53  Restrict Dependabot auto-merge to GitHub Actions updates (#3)</text><text x="12" y="100">2026-12-16  e38f83d  chore: establish GitHub automation baseline (#2)</text><text x="12" y="125">2026-12-13  3169b07  docs: improve discovery of AION forecasting research and its p...</text><text x="12" y="150">2026-12-13  b65b949  Exclude off-schedule forecasts from coverage and error estimat...</text><text x="12" y="175">2026-12-13  5b06c85  Add a standalone forecast audit skill and a matched-sample exa...</text><text x="12" y="200">2026-12-13  1437864  docs: show current AION orchestration and setup in one bilingu...</text>
+</svg>
