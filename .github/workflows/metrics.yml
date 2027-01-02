@@ -1,35 +1,35 @@
-name: 🛰️ metrics
+name: Profile metrics
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "17 18 * * *"
   workflow_dispatch:
   push:
     branches: [master]
+    paths:
+      - .github/workflows/metrics.yml
 
 permissions:
   contents: write
 
-jobs:
-  metrics:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-          token: ${{ secrets.GITHUB_TOKEN }}
+concurrency:
+  group: profile-output
+  queue: max
 
-      - name: Generate metrics SVG (auto-commits to repo)
-        uses: lowlighter/metrics@latest
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           committer_token: ${{ secrets.GITHUB_TOKEN }}
-          committer_branch: master
-          committer_message: "chore(metrics): refresh github-metrics.svg [skip ci]"
-          user: ztxtech
+          committer_branch: output
+          committer_message: "Refresh profile metrics [skip ci]"
+          user: ${{ github.repository_owner }}
           template: classic
           base: "header, metadata"
           config_timezone: Asia/Shanghai
-          config_animations: yes
-          config_output: svg
           filename: docs/github-metrics.svg
-          optimize: yes
+          optimize: "yes"
