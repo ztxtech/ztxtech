@@ -1,156 +1,34 @@
-<div align="center">
+# Tianxiang Zhan
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=800&color=7C3AED&center=true&vCenter=true&repeat=true&width=600&height=50&lines=Graduate%20%40%20UESTC;Building%20Time-Series%20Harness;Agent%20%C3%97%20Uncertainty%20%C3%97%20Time" alt="Typing SVG" />
+I study how agents make decisions from time series. When two forecasts disagree, what evidence would justify choosing one? When should an agent run another experiment?
 
-# 👋 Hi, I'm **Tianxiang Zhan**
+I earned my master’s degree at the University of Electronic Science and Technology of China (UESTC) in 2026 and my bachelor’s degree at Southwest University in 2023.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ztxtech/ztxtech/master/docs/github-metrics.svg" width="720" alt="github metrics" />
-</p>
+[Homepage](https://ztxtech.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=bRYz250AAAAJ) · [ORCID](https://orcid.org/0000-0002-5188-0381) · [DBLP](https://dblp.org/pid/289/0349.html) · [LinkedIn](https://www.linkedin.com/in/ztxtech)
 
-<a href="https://scholar.google.com/citations?user=bRYz250AAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white"/></a>
-<a href="https://orcid.org/0000-0002-5188-0381"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white"/></a>
-<a href="https://dblp.org/pid/289/0349.html"><img src="https://img.shields.io/badge/DBLP-004F9F?style=for-the-badge&logo=dblp&logoColor=white"/></a>
-<a href="https://ztxtech.github.io"><img src="https://img.shields.io/badge/Homepage-7C3AED?style=for-the-badge&logo=google-chrome&logoColor=white"/></a>
+**What I’m building**
 
-</div>
+- [DSTZ](https://github.com/ztxtech/dstz) is a Python library for combining evidence and tracing how each source affects a conclusion. Browse the [methods](https://ztxtech.github.io/dstz/) and [documentation](https://dstz.readthedocs.io/).
+- [AION](https://github.com/ztxtech/aion) helps agents investigate time series. The agent chooses the next experiment, Magpie manages project hooks, and Orca runs the experiment and an independent review. [Paper](https://arxiv.org/abs/2605.25045) · [Recent commits](https://github.com/ztxtech/aion/commits)
+- [Fracast-0](https://github.com/ztxtech/fracast-0) is a pretrained time-series model with 85,000 parameters. It fits in a web page.
+- [ztxexp](https://github.com/ztxtech/ztxexp) runs grids of Python experiments. If a run stops halfway through, you can skip the configurations that already succeeded and compare the results in pandas.
 
----
+I also maintain [Awesome RUA Papers](https://github.com/ztxtech/awesome-rua-paper), a searchable index of research on agents that use robots.
 
-## 🛰️ `whoami`
+**GitHub activity**
 
-```yaml
-> whoami
-name:        Tianxiang Zhan
-role:        Graduate
-affiliation: University of Electronic Science and Technology of China (UESTC)
-location:    Chengdu, China 🇨🇳
-status:      "Graduate from UESTC ↓"
-former:      M.Eng. @ UESTC (2023–2026) · B.Eng. @ SWU (2019–2023)
-mission:     >-
-  Build trustworthy autonomous agents that can reason over, forecast, and act on
-  complex temporal evidence — with explicit uncertainty and stop-discipline.
-```
+![GitHub profile metrics](https://raw.githubusercontent.com/ztxtech/ztxtech/output/docs/github-metrics.svg)
 
-> 🔭 Recently graduated from **UESTC**, pushing **agentic time-series systems**
-> and **uncertainty-aware decision making** further.
-
----
-
-## ⚡ Live Signals (auto-refreshed by GitHub Actions)
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ztxtech/ztxtech/output/dist/github-contribution-grid-snake.svg" width="100%" alt="snake gif" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ztxtech&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" width="100%" alt="activity graph" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ztxtech/ztxtech/output/dist/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/ztxtech/ztxtech/output/dist/github-contribution-grid-snake.svg" width="100%" alt="Contribution history">
+</picture>
 
 <details>
-<summary><b>📡 Latest commits on aion (the harness)</b></summary>
-<br>
+<summary>Latest changes in AION</summary>
 
-<!-- AION-COMMITS:START -->
-- [`9ce5b6b`](https://github.com/ztxtech/aion/commit/9ce5b6b12986a73436a3e7231f8d514965db31a4) — feat: add persistent Frontier recovery for premature Goal closure _(_ztxtech, 2026-10-13_)_
-- [`0cffced`](https://github.com/ztxtech/aion/commit/0cffced09d74b4807d4107a68f8d362c386e4bd1) — fix: resume AION after premature goal closure _(_ztxtech, 2026-10-13_)_
-- [`1e202be`](https://github.com/ztxtech/aion/commit/1e202be7cecd283d8840803f18caaf31d20a8829) — feat: persist AION task state and resume session loops _(_ztxtech, 2026-10-13_)_
-- [`ed8fc5c`](https://github.com/ztxtech/aion/commit/ed8fc5c1b0ddf0f439b27173aa1ec12830248f35) — fix: scope AION hooks to AION agents _(_ztxtech, 2026-10-13_)_
-- [`270a762`](https://github.com/ztxtech/aion/commit/270a762fc7ed52e68996105e8d27c665b3cbc315) — fix: prioritize active tasks on AION board _(_ztxtech, 2026-10-13_)_
-- [`1709cbf`](https://github.com/ztxtech/aion/commit/1709cbf97a007ecb042c76a8521667c783a139b9) — feat: adopt OpenCode V2 plugin on master _(_ztxtech, 2026-10-12_)_
-- [`b0ca149`](https://github.com/ztxtech/aion/commit/b0ca149347650e7064bf65c7a5b200268fc33744) — fix: align gap report example with threshold _(_ztxtech, 2026-10-12_)_
-- [`e42e33c`](https://github.com/ztxtech/aion/commit/e42e33ce1df4b148f4ac32f479ef515bd3776974) — fix: align goal and self-purify contracts _(_ztxtech, 2026-10-12_)_
-<!-- AION-COMMITS:END -->
+[![Recent AION commits](https://raw.githubusercontent.com/ztxtech/ztxtech/output/dist/aion.svg)](https://github.com/ztxtech/aion/commits)
 
 </details>
 
----
-
-## 🔭 What I'm Working On
-
-<div align="center">
-
-[![AION](https://img.shields.io/badge/AION-Time_Series_Harness-7C3AED?style=for-the-badge&logo=openai&logoColor=white)](https://github.com/ztxtech/aion/tree/dev)
-[![Multi-Agent](https://img.shields.io/badge/Multi--Agent-6_Roles-F59E0B?style=for-the-badge)](https://github.com/ztxtech/aion/tree/dev)
-[![Protocols](https://img.shields.io/badge/Protocols-8-06B6D4?style=for-the-badge)](https://github.com/ztxtech/aion/tree/dev)
-[![Skills](https://img.shields.io/badge/Skills-17-8B5CF6?style=for-the-badge)](https://github.com/ztxtech/aion/tree/dev)
-[![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](https://github.com/ztxtech/aion/blob/dev/LICENSE)
-[![arXiv](https://img.shields.io/badge/arXiv-2605.25045-b31b1b?style=for-the-badge&logo=arxiv&logoColor=red)](https://arxiv.org/abs/2605.25045)
-[![Code](https://img.shields.io/badge/Code-ztxtech%2Faion-121011?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ztxtech/aion/tree/dev)
-
-</div>
-
-> **AION** is my flagship project: a **time-series harness** — a control layer that
-> connects task specification, runtime execution, and result assessment into one
-> stable process for next-generation time-series workloads. Built on top of
-> [OpenCode](https://github.com/anomalyco/opencode), with **4 layers** (Task /
-> Workspace / Execution / Review), **6 agents**, **8 protocols**, and **17 skills**.
-
----
-
-## 🧠 Research Directions
-
-<p>
-  <img src="https://img.shields.io/badge/Agentic_Time_Series-7C3AED?style=for-the-badge&logo=robotframework&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Uncertainty_Quantification-EF4444?style=for-the-badge&logo=chartdotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Time_Series_Foundation_Models-0EA5E9?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Multi--Agent_Systems_%26_Governance-F59E0B?style=for-the-badge&logo=apacheairflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Belief_Functions_%2F_Evidence_Theory-10B981?style=for-the-badge&logo=thealgorithms&logoColor=white"/>
-</p>
-
-> `AGENT × TIME × UNCERTAINTY` — research across three orthogonal axes that
-> intersect in **AION**: build agents that operate on temporal evidence, and
-> ground every claim in calibrated uncertainty.
-
----
-
-
-## 🧰 Stack (2026 edition)
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white"/>
-</p>
-
-> 🪦 *Retired from the README:* Django, Flask, MATLAB, Photoshop, scikit-learn,
-> seaborn, pandas, MySQL — the academic-era toolkit. They've been folded into
-> the projects above (or quietly archived).
-
----
-
-## 🌐 Find me elsewhere
-
-<p align="center">
-  <a href="https://twitter.com/ztxtechnology"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/ztxtech"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://bsky.app/profile/ztxtech.bsky.social"><img src="https://img.shields.io/badge/Bluesky-1185FE?style=for-the-badge&logo=bluesky&logoColor=white"/></a>
-  <a href="https://www.researchgate.net/profile/Tianxiang-Zhan"><img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white"/></a>
-  <a href="https://instagram.com/ztxtech"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-  <a href="https://fb.com/ztxtechnology"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/></a>
-</p>
-
----
-
-<div align="center">
-
-<sub>🛰️ *This README is kept in sync with my homepage via self-updating
-GitHub Actions — see <a href="https://github.com/ztxtech/ztxtech/tree/main/.github/workflows">.github/workflows</a>
-(metrics · aion commits · snake · daily quote).*</sub>
-
-<!-- QUOTE-OF-THE-DAY -->
-<!-- quote-of-the-day:2026-12-19 -->
-> 💬 _The harness is the product. The model is replaceable._
-
-_Last refreshed: 2026-12-19 (Asia/Shanghai)_
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=7C3AED,06B6D4,10B981,F59E0B,EF4444&height=120&section=footer"/>
-
-</div>
+![Daily quote](https://raw.githubusercontent.com/ztxtech/ztxtech/output/dist/quote.svg)
